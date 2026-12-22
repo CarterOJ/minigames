@@ -10,6 +10,7 @@ learn game development one concept at a time.
 | [Breakout](breakout/) | Many objects at once, bouncing off the right side, levels as data, lives |
 | [Flappy Bird](flappy_bird/) | Gravity, a scrolling world, creating and removing obstacles, depth |
 | [Moth Swarm](moth_swarm/) | Shooting, enemies that move as a group, sprites and animation |
+| [Tumbleglass](tumbleglass/) | Rotating shapes on a grid, finding connected tiles, chain reactions |
 
 ## Play
 
@@ -21,6 +22,7 @@ uv run pong/main.py
 uv run breakout/main.py
 uv run flappy_bird/main.py
 uv run moth_swarm/main.py
+uv run tumbleglass/main.py
 ```
 
 ## Test
@@ -34,4 +36,5 @@ uv run pytest pong
 uv run pytest breakout
 uv run pytest flappy_bird
 uv run pytest moth_swarm
+uv run pytest tumbleglass
 ```
