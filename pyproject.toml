@@ -1,0 +1,12 @@
+[project]
+name = "minigames"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "pygame-ce>=2.5.8",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
